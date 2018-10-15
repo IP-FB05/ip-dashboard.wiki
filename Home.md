@@ -1,7 +1,7 @@
 # Benötigte Software und Accounts
 ## Generelles
 ### Microsoft Office
-Word wird von jedem Teammitglied benötigt, um die wöchentlichen Berichte im einheitlichen Stil zu halten. Zumindest die Projektleiter sollten zudem auch PowerPoint nutzen.
+Word wird von jedem Teammitglied benötigt, um die wöchentlichen Berichte im einheitlichen Stil zu halten. Zumindest die Projektleiter sollten zudem auch PowerPoint nutzen. Die FH Aachen bietet die Produkte kostenlos an: https://www.fh-aachen.de/hochschule/datenverarbeitungszentrale/soft-und-hardware/microsoft/office365/
 
 ### Trello
 Das Trello Board ist unter folgendem Link zu finden: https://trello.com/b/rsppiccG/dashboard-ip
